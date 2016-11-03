@@ -11,9 +11,9 @@ SELECT  "forms"."state" FROM "forms" WHERE "forms"."company_id" = $1 AND "forms"
 ```
 allocated memory by gem
 -----------------------------------
-   6525440  activesupport-4.2.6
-   2687315  2.2.3/lib
-   1018240  activemodel-4.2.6
+   6_525_440  activesupport-4.2.6
+   2_687_315  2.2.3/lib
+   1_018_240  activemodel-4.2.6
 ```
 
 ### Improved:
@@ -29,7 +29,7 @@ SELECT "forms"."state" FROM "forms" WHERE "forms"."company_id" = $1 AND "forms".
 ```
 allocated memory by gem
 -----------------------------------
-    114128  activerecord-4.2.6
-     36743  activesupport-4.2.6
-     24376  factory_girl-4.7.0
+    114_128  activerecord-4.2.6
+     36_743  activesupport-4.2.6
+     24_376  factory_girl-4.7.0
 ```
