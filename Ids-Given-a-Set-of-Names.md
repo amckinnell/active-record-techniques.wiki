@@ -38,8 +38,6 @@ SELECT "forms"."id" FROM "forms" WHERE "forms"."company_id" = $1 AND
 ```
 allocated memory by gem
 -----------------------------------
-allocated memory by gem
------------------------------------
     138_965  activerecord-4.2.6
       2_786  arel-6.0.3
        728  activesupport-4.2.6
