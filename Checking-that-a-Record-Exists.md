@@ -11,9 +11,9 @@ SELECT "forms".* FROM "forms" WHERE "forms"."company_id" = $1 AND "forms"."name"
 ```
 allocated memory by gem
 -----------------------------------
-    175076  activerecord-4.2.6
-      1765  arel-6.0.3
-      1423  activesupport-4.2.6
+    175_076  activerecord-4.2.6
+      1_765  arel-6.0.3
+      1_423  activesupport-4.2.6
 ```
 
 ### Improved:
@@ -29,7 +29,7 @@ SELECT 1 AS one FROM "forms" WHERE "forms"."company_id" = $1 AND "forms"."name" 
 ```
 allocated memory by gem
 -----------------------------------
-     28105  activesupport-4.2.6
-     17274  activerecord-4.2.6
-      2097  arel-6.0.3
+     28_105  activesupport-4.2.6
+     17_274  activerecord-4.2.6
+      2_097  arel-6.0.3
 ```
